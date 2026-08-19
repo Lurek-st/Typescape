@@ -1,0 +1,56 @@
+{
+  "art_direction_version": "1.6",
+  "web_bootstrap_version": "1.0",
+  "missing_required_files": [],
+  "canonical_level2_controls": [
+    "orientation",
+    "headline_role",
+    "scale",
+    "depth",
+    "polarity",
+    "headline",
+    "copy_density"
+  ],
+  "schema_keys_detected": [
+    "orientation",
+    "headline_role",
+    "scale",
+    "depth",
+    "polarity",
+    "headline",
+    "copy_density"
+  ],
+  "checks": {
+    "required_files_present": true,
+    "zh_cn_supported": true,
+    "english_supported": true,
+    "poster_copy_english_only": true,
+    "exact_seven_controls_present": true,
+    "level_1_present": true,
+    "level_2_present": true,
+    "recommended_markers_present": true,
+    "no_level_3_exposed": true,
+    "no_prefer_force_exposed": true,
+    "no_photo_preapproval_loop": true,
+    "full_render_mode": true,
+    "plan_and_prompt_mode": true,
+    "no_vision_truthfulness": true,
+    "bootstrap_handshake": true,
+    "installed_skill_bridge": true,
+    "readme_no_install_path": true,
+    "readme_installed_path": true,
+    "schema_has_exact_7_controls": true
+  },
+  "anti_term_counts_including_negations": {
+    "level3_value": 3,
+    "prefer_value": 0,
+    "force_value": 0
+  },
+  "positive_forbidden_hits": {
+    "positive_level3": 0,
+    "positive_prefer": 0,
+    "positive_force": 0
+  },
+  "all_checks_pass": true,
+  "file_count": 32
+}

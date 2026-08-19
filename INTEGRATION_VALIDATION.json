@@ -1,0 +1,55 @@
+{
+  "version": "1.6.0",
+  "missing_required_files": [],
+  "checks": {
+    "version_1_6": true,
+    "backdrop_role_present": true,
+    "display_role_present": true,
+    "interlocked_present": true,
+    "horizontal_first_class": true,
+    "no_rising_house_prior": true,
+    "neutral_tie_break": true,
+    "backdrop_scale_present": true,
+    "display_scale_present": true,
+    "structural_word_recognition": true,
+    "display_worst_glyph_retained": true,
+    "backdrop_overlay_permit": true,
+    "designed_condensed_not_stretch": true,
+    "polarity_adaptive": true,
+    "v14_support_retained": true,
+    "rising_geometry_retained": true,
+    "mandatory_script_retained": true,
+    "rubric_total_100": true
+  },
+  "rubric_weights": [
+    16,
+    14,
+    12,
+    8,
+    9,
+    8,
+    9,
+    7,
+    7,
+    3,
+    3,
+    2,
+    1,
+    1
+  ],
+  "rubric_total": 100,
+  "banned_active_pattern_hits": {
+    "active_70_30_prior": [],
+    "active_both_valid_rising_default": [],
+    "active_universal_detached_default": [],
+    "active_general_65_100_scale": []
+  },
+  "historical_supersession_notices": {
+    "HEADLINE_ORIENTATION_SPECIFICATION.md": true,
+    "HEADLINE_CLEARANCE_AND_LOCAL_CONTRAST_SPECIFICATION.md": true,
+    "TYPOGRAPHY_GEOMETRY_AND_SPACING_SPECIFICATION.md": true,
+    "PLACEMENT_AND_CLEARANCE_SPECIFICATION.md": true
+  },
+  "all_checks_pass": true,
+  "file_count": 27
+}
